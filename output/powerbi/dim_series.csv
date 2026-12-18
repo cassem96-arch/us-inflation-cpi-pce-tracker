@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+CPIAUCSL,Headline CPI (All Items),index,pct,"Monthly, index 1982-84=100",True,False
+CPILFESL,Core CPI (Ex Food & Energy),index,pct,"Monthly, index 1982-84=100",False,False
+PCEPI,Headline PCE Price Index,index,pct,"Monthly, index 2017=100",False,False
+PCEPILFE,Core PCE Price Index,index,pct,"Monthly, index 2017=100",False,False
+CUSR0000SAH1,CPI Shelter,index,pct,"Monthly, index 1982-84=100",False,False
+CPIENGSL,CPI Energy,index,pct,"Monthly, index 1982-84=100",False,True

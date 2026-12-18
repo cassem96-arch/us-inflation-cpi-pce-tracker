@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2026-03-01,CPIAUCSL,Headline CPI (All Items),330.293,0.008651,Up,Uptrend,High,True
+2026-09-01,CPIAUCSL,Headline CPI (All Items),336.298,0.006485,Up,Uptrend,High,False
+2026-04-01,CPIAUCSL,Headline CPI (All Items),332.407,0.0064,Up,Uptrend,High,True
+2026-05-01,CPIAUCSL,Headline CPI (All Items),333.979,0.004729,Up,Uptrend,High,False
+2024-03-01,CPIAUCSL,Headline CPI (All Items),312.345,0.004431,Up,Uptrend,High,True
+2025-01-01,CPIAUCSL,Headline CPI (All Items),318.961,0.004273,Up,Uptrend,Medium,True
+2026-06-01,CPIAUCSL,Headline CPI (All Items),332.568,-0.004225,Down,Uptrend,High,False
+2024-02-01,CPIAUCSL,Headline CPI (All Items),310.967,0.004098,Up,Uptrend,Medium,True
+2026-08-01,CPIAUCSL,Headline CPI (All Items),334.131,0.00396,Up,Uptrend,High,False
+2026-10-01,CPIAUCSL,Headline CPI (All Items),337.476,0.003503,Up,Uptrend,High,False

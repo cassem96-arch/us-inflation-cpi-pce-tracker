@@ -1,0 +1,7 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+CPIAUCSL,Headline CPI (All Items),309.698,337.476,-0.004225,2026-06-01
+CPIENGSL,CPI Energy,272.681,340.197,-0.071126,2026-07-01
+CPILFESL,Core CPI (Ex Food & Energy),314.319,339.9,-0.000167,2026-06-01
+CUSR0000SAH1,CPI Shelter,392.322,433.224,0.0,2024-01-01
+PCEPI,Headline PCE Price Index,122.206,132.703,-0.001029,2026-06-01
+PCEPILFE,Core PCE Price Index,121.201,131.312,0.0,2024-01-01

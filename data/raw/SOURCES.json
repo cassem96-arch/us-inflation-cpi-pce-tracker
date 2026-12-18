@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "CPIAUCSL",
+      "name": "Headline CPI (All Items)",
+      "frequency": "Monthly, index 1982-84=100",
+      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1947-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 959,
+      "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080"
+    },
+    {
+      "series_id": "CPILFESL",
+      "name": "Core CPI (Ex Food & Energy)",
+      "frequency": "Monthly, index 1982-84=100",
+      "url": "https://fred.stlouisfed.org/series/CPILFESL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1957-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 839,
+      "sha256": "abff017b57d7cae6951060865e5ea43a15ce17375b9a3573f1c89b8c5ccd925c"
+    },
+    {
+      "series_id": "PCEPI",
+      "name": "Headline PCE Price Index",
+      "frequency": "Monthly, index 2017=100",
+      "url": "https://fred.stlouisfed.org/series/PCEPI",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1959-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 814,
+      "sha256": "b1b268da7dc4ae774a6d69e39bd1f852ef36ede9cad484c4cea6b984b766aa0e"
+    },
+    {
+      "series_id": "PCEPILFE",
+      "name": "Core PCE Price Index",
+      "frequency": "Monthly, index 2017=100",
+      "url": "https://fred.stlouisfed.org/series/PCEPILFE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1959-01-01",
+      "last_observation": "2026-10-01",
+      "rows": 814,
+      "sha256": "9700c9781bf6a026b042523fc0e63bb79e4e6f872fd088d3ba7ebf26edbbc355"
+    },
+    {
+      "series_id": "CUSR0000SAH1",
+      "name": "CPI Shelter",
+      "frequency": "Monthly, index 1982-84=100",
+      "url": "https://fred.stlouisfed.org/series/CUSR0000SAH1",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAH1",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1953-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 887,
+      "sha256": "53312622c3bce4ce2a42e68176bc90c97e4878c9f93c61b318f285defe68c012"
+    },
+    {
+      "series_id": "CPIENGSL",
+      "name": "CPI Energy",
+      "frequency": "Monthly, index 1982-84=100",
+      "url": "https://fred.stlouisfed.org/series/CPIENGSL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIENGSL",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1957-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 839,
+      "sha256": "4a87694c92a7fc5697b90c17734710e658ff670c6f4a3c96ec19e4ba1f198b62"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+CPIAUCSL,Headline CPI (All Items),index,pct,308.741,337.476,0.093072,309.698,2024-01-01,337.476,2026-10-01,-0.004225,2026-06-01,14,Uptrend,335.9683,334.5442
+CPILFESL,Core CPI (Ex Food & Energy),index,pct,313.195,339.9,0.085266,314.319,2024-01-01,339.9,2026-10-01,-0.000167,2026-06-01,21,Uptrend,338.8537,337.5893
+PCEPI,Headline PCE Price Index,index,pct,121.76,132.703,0.089874,122.206,2024-01-01,132.703,2026-10-01,-0.001029,2026-06-01,21,Uptrend,132.2037,131.6905
+PCEPILFE,Core PCE Price Index,index,pct,120.694,131.312,0.087975,121.201,2024-01-01,131.312,2026-10-01,0.0,2024-01-01,28,Uptrend,130.9153,130.4432
+CUSR0000SAH1,CPI Shelter,index,pct,390.139,433.224,0.110435,392.322,2024-01-01,433.224,2026-10-01,0.0,2024-01-01,26,Uptrend,431.7863,430.1588
+CPIENGSL,CPI Energy,index,pct,280.763,340.197,0.211687,272.681,2024-09-01,340.197,2026-10-01,-0.071126,2026-07-01,3,Uptrend,333.0597,328.6102
